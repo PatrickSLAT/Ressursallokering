@@ -1,1 +1,40 @@
+table {
+                border-collapse: collapse;
+                width: 100%
+            }
 
+            th,td {
+                border: 1px solid #ccc;
+                padding: 6px;
+                text-align: center
+            }
+
+            th {
+                background: #1f4e79;
+                color: #fff;
+                position: sticky;
+                top: 0
+            }
+
+            .sticky {
+                position: sticky;
+                left: 0;
+                background: #fff;
+                font-weight: 700
+            }
+
+            .green {
+                background: #c6efce
+            }
+
+            .yellow {
+                background: #ffe699
+            }
+
+            .red {
+                background: #f4b6b6
+            }
+
+            input,select,button {
+                padding: 6px
+            }
